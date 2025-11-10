@@ -1,0 +1,15 @@
+services:
+  codebase-genius:
+    build: .
+    ports:
+      - "8080:8080"
+      - "8501:8501"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./.env:/app/.env
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    restart: unless-stopped   # FIXED: was "restart-Med"

@@ -1,0 +1,6 @@
+jaclang==0.8.10
+gitpython
+tree-sitter
+tree-sitter-python
+streamlit
+python-dotenv
